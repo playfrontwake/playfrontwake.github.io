@@ -1,0 +1,50 @@
+{
+  "icons": [
+    {
+      "src": "icons/apple-touch-icon.1270c47840d0.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/frontwake-192.361b9a7be5eb.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/frontwake.96c503c456cf.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/frontwake-maskable-192.5354af065edb.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon512_maskable.70d0f66e527c.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "orientation": "any",
+  "display_override": [
+    "fullscreen",
+    "minimal-ui"
+  ],
+  "display": "standalone",
+  "dir": "auto",
+  "lang": "en",
+  "name": "FRONTWAKE",
+  "short_name": "FRONTWAKE",
+  "start_url": "/",
+  "id": "/",
+  "theme_color": "#0e161a",
+  "background_color": "#0e161a",
+  "description": "FRONTWAKE - strategy on real-world maps, playable offline once downloaded.",
+  "scope": "/"
+}

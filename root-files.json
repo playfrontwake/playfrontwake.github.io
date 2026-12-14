@@ -1,0 +1,62 @@
+{
+  ".well-known/apple-developer-merchantid-domain-association": {
+    "type": "text/plain; charset=utf-8",
+    "key": "_assets/root/.well-known/apple-developer-merchantid-domain-association.6c1f5d74f1b0"
+  },
+  ".well-known/assetlinks.json": {
+    "type": "application/json",
+    "key": "_assets/root/.well-known/assetlinks.5831a969a41e.json"
+  },
+  "ads.txt": {
+    "type": "text/plain; charset=utf-8",
+    "key": "_assets/root/ads.5140dec8fc20.txt"
+  },
+  "apple-touch-icon.png": {
+    "type": "image/png",
+    "key": "_assets/root/apple-touch-icon.1270c47840d0.png"
+  },
+  "frontwake/favicon-16.png": {
+    "type": "image/png",
+    "key": "_assets/root/frontwake/favicon-16.64aab30ca49a.png"
+  },
+  "frontwake/favicon.png": {
+    "type": "image/png",
+    "key": "_assets/root/frontwake/favicon.842fb9e43e0b.png"
+  },
+  "frontwake/frontwake_logo.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/frontwake_logo.5c6c841ec454.webp"
+  },
+  "frontwake/loading_screen_bg.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/loading_screen_bg.16c4aa82094f.webp"
+  },
+  "frontwake/main_menu_bg.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/main_menu_bg.e379fdd8ce54.webp"
+  },
+  "frontwake/touch.png": {
+    "type": "image/png",
+    "key": "_assets/root/frontwake/touch.1270c47840d0.png"
+  },
+  "frontwake/units/buildings-atlas.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/buildings-atlas.288222254ad3.webp"
+  },
+  "frontwake/units/ships-atlas.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/ships-atlas.39c2c81fa04b.webp"
+  },
+  "privacy-policy.html": {
+    "type": "text/html; charset=utf-8",
+    "key": "_assets/root/privacy-policy.9b0439b25fb9.html"
+  },
+  "robots.txt": {
+    "type": "text/plain; charset=utf-8",
+    "key": "_assets/root/robots.03ee77e19ec6.txt"
+  },
+  "terms-of-service.html": {
+    "type": "text/html; charset=utf-8",
+    "key": "_assets/root/terms-of-service.b3c5eb54d087.html"
+  }
+}
