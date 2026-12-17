@@ -39,13 +39,117 @@
     "type": "image/png",
     "key": "_assets/root/frontwake/touch.1270c47840d0.png"
   },
+  "frontwake/units/air_missile.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/air_missile.14afd220a969.webp"
+  },
+  "frontwake/units/air_strike_icon.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/air_strike_icon.3d195ad24a70.webp"
+  },
+  "frontwake/units/aircraft_carrier.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/aircraft_carrier.d3a8f5f23bc7.webp"
+  },
+  "frontwake/units/aircraft_carrier_icon.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/aircraft_carrier_icon.fd222a5a9933.webp"
+  },
+  "frontwake/units/anti_aircraft_battery.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/anti_aircraft_battery.c34af87ce493.webp"
+  },
+  "frontwake/units/anti_aircraft_battery_icon.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/anti_aircraft_battery_icon.f0e30d7a8a5b.webp"
+  },
   "frontwake/units/buildings-atlas.webp": {
     "type": "image/webp",
-    "key": "_assets/root/frontwake/units/buildings-atlas.288222254ad3.webp"
+    "key": "_assets/root/frontwake/units/buildings-atlas.7df2362877c8.webp"
+  },
+  "frontwake/units/cyber_attack_icon.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/cyber_attack_icon.d8a463253273.webp"
+  },
+  "frontwake/units/cyber_command_center.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/cyber_command_center.1b48d8711117.webp"
+  },
+  "frontwake/units/fighter_jet.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/fighter_jet.1be05e650b22.webp"
+  },
+  "frontwake/units/fighter_jet_icon.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/fighter_jet_icon.50785088f8e5.webp"
+  },
+  "frontwake/units/military_airbase.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/military_airbase.a021f1067c8b.webp"
+  },
+  "frontwake/units/military_airbase_icon.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/military_airbase_icon.a70f00180827.webp"
+  },
+  "frontwake/units/military_base.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/military_base.d54028d0c85d.webp"
+  },
+  "frontwake/units/military_base_icon.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/military_base_icon.a4fc33402620.webp"
+  },
+  "frontwake/units/paratrooper.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/paratrooper.7f99cdfe56f5.webp"
+  },
+  "frontwake/units/radar_station.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/radar_station.dabbb578d56e.webp"
+  },
+  "frontwake/units/radar_station_icon.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/radar_station_icon.87cf4bccd7aa.webp"
+  },
+  "frontwake/units/recon_drone.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/recon_drone.c6cb1c174e1f.webp"
+  },
+  "frontwake/units/recon_drone_icon.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/recon_drone_icon.193bf76988dc.webp"
+  },
+  "frontwake/units/reconnaissance_icon.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/reconnaissance_icon.9122a334dad0.webp"
+  },
+  "frontwake/units/recruit_troops_icon.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/recruit_troops_icon.ca27de410f39.webp"
   },
   "frontwake/units/ships-atlas.webp": {
     "type": "image/webp",
-    "key": "_assets/root/frontwake/units/ships-atlas.39c2c81fa04b.webp"
+    "key": "_assets/root/frontwake/units/ships-atlas.4d84f7a93948.webp"
+  },
+  "frontwake/units/strategic_missile.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/strategic_missile.c5ceaf55987e.webp"
+  },
+  "frontwake/units/tanker_aircraft.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/tanker_aircraft.fc13cc20c02e.webp"
+  },
+  "frontwake/units/tanker_aircraft_icon.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/tanker_aircraft_icon.f626cf74179c.webp"
+  },
+  "frontwake/units/transport_aircraft.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/transport_aircraft.ccc05ce3cacd.webp"
+  },
+  "frontwake/units/transport_aircraft_icon.webp": {
+    "type": "image/webp",
+    "key": "_assets/root/frontwake/units/transport_aircraft_icon.012ccfad8ecd.webp"
   },
   "privacy-policy.html": {
     "type": "text/html; charset=utf-8",

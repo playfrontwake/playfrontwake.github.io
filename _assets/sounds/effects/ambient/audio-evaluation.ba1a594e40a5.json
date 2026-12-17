@@ -1,0 +1,367 @@
+[
+  {
+    "runtime": "resources/sounds/effects/military/fw-jet-loop.mp3",
+    "original": "jet-pass-4.ogg",
+    "duration_s": 12.997,
+    "bytes": 130656,
+    "sha256": "8672d3533e57238202f4aca3c761edf109c24c8359312900cee91f825784754e",
+    "processing": "volume=-3.42dB,afade=t=in:d=0.11,afade=t=out:st=12.847:d=0.15",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**flyover** by cognito perceptu. CC0 1.0 (public domain). https://freesound.org/people/cognito perceptu/sounds/723183/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-drone-loop.mp3",
+    "original": "loop-drone-1.ogg",
+    "duration_s": 24,
+    "bytes": 240632,
+    "sha256": "5fe95cba67c1349f5568bbf403e969714ec59034b307a6987a3e68a931674afb",
+    "processing": "volume=-4.91dB,afade=t=in:d=0.11,afade=t=out:st=23.85:d=0.15",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**uav unmanned surveillance drone 2** by PostProdDog. CC0 1.0 (public domain). https://freesound.org/people/PostProdDog/sounds/537598/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-tanker-loop.mp3",
+    "original": "plane-cabin-1.ogg",
+    "duration_s": 31,
+    "bytes": 310640,
+    "sha256": "dd644da2f5f6d0985d961b872c46d52ecab6cad2b3c2aad740805f4cc9b2aa81",
+    "processing": "volume=-0.64dB,afade=t=in:d=0.11,afade=t=out:st=30.85:d=0.15",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**G07-19_4 Engine Prop Steady Int or Ext Amb.wav** by craigsmith. CC0 1.0 (public domain). https://freesound.org/people/craigsmith/sounds/437863/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-transport-loop.mp3",
+    "original": "plane-pass-3.ogg",
+    "duration_s": 17.7,
+    "bytes": 177677,
+    "sha256": "405ee6a5b245ca5aad14e5efc4accc0003d5c43e5c2ccc9d07e38718f9719a77",
+    "processing": "volume=-4.63dB,afade=t=in:d=0.11,afade=t=out:st=17.55:d=0.15",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**Hercules C130** by Sandermotions. CC0 1.0 (public domain). https://freesound.org/people/Sandermotions/sounds/330816/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-carrier-engine-loop.mp3",
+    "original": "rep-patrol-engine-1.ogg",
+    "duration_s": 18,
+    "bytes": 180811,
+    "sha256": "85d91a20615b7891674c335beee04429ce754549b86d94e400e54377a7efe599",
+    "processing": "volume=-10.16dB,afade=t=in:d=0.11,afade=t=out:st=17.85:d=0.15",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**Speedboat In and By, Medium Distance** by CHallSmith. CC0 1.0 (public domain). https://freesound.org/people/CHallSmith/sounds/870596/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-rifle-fire.mp3",
+    "original": "fire-rifle-1.ogg",
+    "duration_s": 0.511,
+    "bytes": 5791,
+    "sha256": "279e6a199690c5a042db0bb5f365791d2a701d0ed8161eb0fd7c01957cfe047d",
+    "processing": "volume=2.78dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**M4A1 Rifle Shot 1** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/854176/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-machine-gun.mp3",
+    "original": "fire-mg-1.ogg",
+    "duration_s": 2.23,
+    "bytes": 23032,
+    "sha256": "5f42ac3364b5c05596c8ffc911404aa6560a4d9480c002e26875506d92bd6ca8",
+    "processing": "volume=4.93dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**M2 .50-caliber machine gun live fire, Grafenwoehr** by Markus Rauchenberger, U.S. Army. Public domain (work of the US Army). https://commons.wikimedia.org/wiki/File:M2 browning.webm"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-aa-cannon.mp3",
+    "original": "cram-fire-3.ogg",
+    "duration_s": 2.3,
+    "bytes": 23815,
+    "sha256": "c719a593c814bf92d36d8d12fe6336e3a6f27891909462bd7ea9926263bf9c63",
+    "processing": "volume=-3.71dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**CIWS Live Fire Exercise Onboard USS Boxer (LHD 4)** by U.S. Navy (DVIDS). Public domain (work of the US Army). https://www.dvidshub.net/video/462224"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-ground-explosion.mp3",
+    "original": "blast-medium-3.ogg",
+    "duration_s": 2.07,
+    "bytes": 21464,
+    "sha256": "e056538a3a89f8c294ac70740ab278fe296b8dfe11397fc79fc38f7fc71227a2",
+    "processing": "volume=4.95dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**Explosion and Rubble/Debris** by deleted_user_1887925. CC0 1.0 (public domain). https://freesound.org/people/deleted_user_1887925/sounds/132929/",
+      "**Explosive** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/189778/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-distant-explosion.mp3",
+    "original": "blast-far-4.ogg",
+    "duration_s": 1.231,
+    "bytes": 13105,
+    "sha256": "12cc50bd11261e0bf5231460e282a84a1690fef47ec31442b9687f9849da9081",
+    "processing": "volume=3.77dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**Distant Tank Shots** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/184275/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-air-missile-launch.mp3",
+    "original": "air-missile-1.ogg",
+    "duration_s": 2.3,
+    "bytes": 23815,
+    "sha256": "be7a4a477cbd701267550fc68475637f16766875324de1334d22e466a75f33b1",
+    "processing": "volume=-4.93dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**IFPC Inc 2-I launch of an AIM-9X Sidewinder Missile** by U.S. Army. Public domain (work of the US government). https://commons.wikimedia.org/wiki/File:IFPC_Inc_2-I_launch_of_an_AIM-9X_Sidewinder_Missile.ogv"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-air-missile-impact.mp3",
+    "original": "blast-large-3.ogg",
+    "duration_s": 6,
+    "bytes": 60648,
+    "sha256": "3b511fee6abcf157762d9f8a59d49fb3fb91d40016e7eccb12110dd9ce2dc7ac",
+    "processing": "volume=-0.82dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**Explosion 1 (Burning Car rec by Ñado)** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/843247/",
+      "**Massive Explosion** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/741175/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-aircraft-crash.mp3",
+    "original": "blast-medium-6.ogg",
+    "duration_s": 2.644,
+    "bytes": 27211,
+    "sha256": "19b5c26ac71a27c0168ea556922f1868d1c370f00e77a6cedb428ae5ef02a3a9",
+    "processing": "volume=3.17dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**Explosion and Rubble/Debris** by deleted_user_1887925. CC0 1.0 (public domain). https://freesound.org/people/deleted_user_1887925/sounds/132929/",
+      "**Explosion, Medium Blast** by Kinoton. CC0 1.0 (public domain). https://freesound.org/people/Kinoton/sounds/516914/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-building-destroyed.mp3",
+    "original": "collapse-1.ogg",
+    "duration_s": 3,
+    "bytes": 30607,
+    "sha256": "dce5e17c7bcd8560b19c51e155f29b4a1cec34e167d86c8e1d564b2eb30e79b6",
+    "processing": "volume=-3.48dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**building collapse / demolition** by greyfeather. CC0 1.0 (public domain). https://freesound.org/people/greyfeather/sounds/712918/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-ground-battle-loop.mp3",
+    "original": "amb-skirmish-1.ogg",
+    "duration_s": 36,
+    "bytes": 360795,
+    "sha256": "527bae9706b9c4e73d4c27c2d95b57fff1af56e86e4507b5d49dae042e72ab90",
+    "processing": "volume=0.22dB,afade=t=in:d=0.11,afade=t=out:st=35.85:d=0.15",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**M2 .50-caliber machine gun live fire, Grafenwoehr** by Markus Rauchenberger, U.S. Army. Public domain (work of the US Army). https://commons.wikimedia.org/wiki/File:M2 browning.webm",
+      "**M240 Machine Gun Burst 2** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/854638/",
+      "**M240 Machine Gun Burst 4** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/854640/",
+      "**M4A1 Rifle Shot 10** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/854231/",
+      "**M4A1 Rifle Shot 12** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/854233/",
+      "**M4A1 Rifle Shot 6** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/854227/",
+      "**M4A1 Rifle Shot 7** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/854228/",
+      "**M4A1 Rifle Shot 8** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/854229/",
+      "**M4A1 Rifle Two Shot Burst** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/854234/",
+      "**M4A1 Shot** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/854207/",
+      "**Machine Gun 6 Shot Burst** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/854346/",
+      "**Machine Gun Burst Loop End** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/854642/",
+      "**Machine Gun Burst Loop Middle (10 Shots)** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/854643/",
+      "**Machine Gun Burst Loop Start** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/854644/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/military/fw-intercept.mp3",
+    "original": "blast-small-3.ogg",
+    "duration_s": 0.416,
+    "bytes": 4746,
+    "sha256": "1ef68efd1c85306bea4b0c50d36534be013e6b1551a1dc547a688de37b041197",
+    "processing": "volume=6.66dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**Explosion 4 (Burning Car rec by Ñado)** by qubodup. CC0 1.0 (public domain). https://freesound.org/people/qubodup/sounds/843250/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/warship-shot.mp3",
+    "original": "fire-cannon-3.ogg",
+    "duration_s": 2.8,
+    "bytes": 28779,
+    "sha256": "cd4b066b68c667343bbe75e25b610f4c4f152efb413f5b6b8086ba3c7f2d4041",
+    "processing": "volume=9.44dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**RMBK KMEP 17-6 Tank Live Fire Interview-B-Roll** by Braden Anderson, U.S. Marine Corps. Public domain (work of the US government). https://commons.wikimedia.org/wiki/File:RMBK_KMEP_17-6_Tank_Live_Fire_Interview-B-Roll.ogv"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/click.mp3",
+    "original": "ui-click-1.ogg",
+    "duration_s": 0.141,
+    "bytes": 2134,
+    "sha256": "078a0da3aa170982d994d223a9f9da62b2ca975192d7aeab7d0209e6115a9196",
+    "processing": "volume=-0.27dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**PSA 10.5in AR Fire Switch** by smill.and.welson. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). https://freesound.org/people/smill.and.welson/sounds/698335/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/click-1.mp3",
+    "original": "ui-click-2.ogg",
+    "duration_s": 0.102,
+    "bytes": 1611,
+    "sha256": "a8bc0b7a2342db5a2f93f2f3d53b98b544d4fa8fc7092590a770390814293e63",
+    "processing": "volume=-0.48dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**A small pistol's magazine being removed** by serøutōnin--deprivəd. CC0 1.0 (public domain). https://freesound.org/people/serøutōnin--deprivəd/sounds/719243/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/click-2.mp3",
+    "original": "ui-select-1.ogg",
+    "duration_s": 0.262,
+    "bytes": 3440,
+    "sha256": "53cd890b0ae1b06b6fad8357036e9c57c678fc9021e6c9378755efda75abcd64",
+    "processing": "volume=-6.09dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**Viper G2 Bolt Release Press (Dry)** by smill.and.welson. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). https://freesound.org/people/smill.and.welson/sounds/698494/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/click-3.mp3",
+    "original": "ui-confirm-1.ogg",
+    "duration_s": 0.826,
+    "bytes": 8926,
+    "sha256": "95ef68a007b44822214dd7b0a9e9e3268017d838d8fdc8a1beba47d4535f8b89",
+    "processing": "volume=-9.80dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**An M1 Garand clip being ejected with ping** by serøutōnin--deprivəd. CC0 1.0 (public domain). https://freesound.org/people/serøutōnin--deprivəd/sounds/725398/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/sam-shoot.mp3",
+    "original": "fire-vls-1.ogg",
+    "duration_s": 10.16,
+    "bytes": 102183,
+    "sha256": "804d614eec64ee9f62ae2d84179b3d0437b78d2c7755775f014582d170829c85",
+    "processing": "volume=-2.95dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**USS Delbert D Black (DDG 119) Fires a Tomahawk Land Attack Missile** by U.S. Navy. Public domain (work of the US government). https://commons.wikimedia.org/wiki/File:USS_Delbert_D_Black_(DDG_119)_Fires_a_Tomahawk_Land_Attack_Missile_(997801).webm"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/sam-hit.mp3",
+    "original": "blast-small-4.ogg",
+    "duration_s": 1.6,
+    "bytes": 16762,
+    "sha256": "756ab0dd9dc27591c7d5f860c9f9c1a7be70206b309990ef28161820abcffca3",
+    "processing": "volume=3.20dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**Explosion and Rubble/Debris** by deleted_user_1887925. CC0 1.0 (public domain). https://freesound.org/people/deleted_user_1887925/sounds/132929/",
+      "**Sharp Explosion 1 (of 5)** by Rudmer_Rotteveel. CC0 1.0 (public domain). https://freesound.org/people/Rudmer_Rotteveel/sounds/336006/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/ambient/fw-amb-wind.mp3",
+    "original": "amb-wind-1.ogg",
+    "duration_s": 29,
+    "bytes": 407083,
+    "sha256": "983d3fba38bdeb0fcfc245db63e844cbdff5930b8c948f2002a1cd588925d863",
+    "processing": "volume=1.36dB,afade=t=in:d=0.11,afade=t=out:st=28.85:d=0.15",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**wind light desert day steady eerie with crickets** by kyles. CC0 1.0 (public domain). https://freesound.org/people/kyles/sounds/454361/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/ambient/fw-amb-rain.mp3",
+    "original": "amb-rain-2.ogg",
+    "duration_s": 30,
+    "bytes": 420980,
+    "sha256": "e8ac4682a48880ad0c87c049fc9dc209584928a07a27916d38082eb4a2e83604",
+    "processing": "volume=-1.57dB,afade=t=in:d=0.11,afade=t=out:st=29.85:d=0.15",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**Mũi Né Phan Thiet - Heavy Monsson rain** by Marschal. CC0 1.0 (public domain). https://freesound.org/people/Marschal/sounds/748463/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/ambient/fw-amb-night.mp3",
+    "original": "amb-night-2.ogg",
+    "duration_s": 30,
+    "bytes": 420980,
+    "sha256": "334a986c593be2deda3e9034d34fa2e777111111273001460af6edb67558f429",
+    "processing": "volume=0.50dB,afade=t=in:d=0.11,afade=t=out:st=29.85:d=0.15",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**country rural night crickets and distant dog bark with nice slap echo and gust of wind through trees and distant scooter pass Mallorca, Spain** by kyles. CC0 1.0 (public domain). https://freesound.org/people/kyles/sounds/450341/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/ambient/fw-amb-surf.mp3",
+    "original": "amb-surf-3.ogg",
+    "duration_s": 24,
+    "bytes": 336866,
+    "sha256": "7e2992b7eed331939f11922b20b86a16cdc1847c6b120391f5d33d2545d671cf",
+    "processing": "volume=-1.45dB,afade=t=in:d=0.11,afade=t=out:st=23.85:d=0.15",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**20170226_surf** by dobroide. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). https://freesound.org/people/dobroide/sounds/383925/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/ambient/fw-thunder.mp3",
+    "original": "thunder-far-1.ogg",
+    "duration_s": 8,
+    "bytes": 113049,
+    "sha256": "2f29218b9f45847d0a6684d5caf9d97f2e2dfaed8fa9ab659df520626588764f",
+    "processing": "volume=4.26dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**180806 Thunder, distant rolling boomy, rain drops TORONTO** by TRP. CC0 1.0 (public domain). https://freesound.org/people/TRP/sounds/572443/"
+    ]
+  },
+  {
+    "runtime": "resources/sounds/effects/ambient/fw-thunder-near.mp3",
+    "original": "thunder-1.ogg",
+    "duration_s": 9,
+    "bytes": 126946,
+    "sha256": "888ff1ce2fb2cb6ce59f1ed13b6c741c4c0fea4403a5da303d2f512ee022c1ea",
+    "processing": "volume=7.90dB",
+    "credits": "resources/sounds/effects/ambient/WARFRONT-SOUND-CREDITS.md",
+    "attribution": [
+      "**200817 Thunder, pretty close crack 4pm** by TRP. CC0 1.0 (public domain). https://freesound.org/people/TRP/sounds/567945/"
+    ]
+  }
+]

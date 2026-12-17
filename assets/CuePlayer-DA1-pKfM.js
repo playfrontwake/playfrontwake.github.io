@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-DRW34idl.js";var t=e({audioControls:()=>s,playCue:()=>i,setAudioControls:()=>o,setCuePlayer:()=>r}),n=null;function r(e){n=e}function i(e){n?.(e)}var a=null;function o(e){a=e}function s(){return a}export{r as a,o as i,s as n,i as r,t};
