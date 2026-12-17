@@ -1,0 +1,1 @@
+import{$a as e,Do as t,Rs as n,va as r}from"./index-B8Thjv12.js";async function i(){if(!await e())return{kind:`signed_out`};let t=await n();return t===!1?{kind:`unknown`}:await a(t)?{kind:`signed_in`,me:t}:{kind:`signed_out`}}async function a(e){return r(e.user)?!0:t.isOnGamePortal()&&await t.getUserProfile()!==null}export{i as n,a as t};
